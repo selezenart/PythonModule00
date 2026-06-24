@@ -7,5 +7,5 @@ def ft_count_harvest_recursive():
         else:
             print(f"Day {day}")
             count(day + 1)
-    
+
     count(1)
